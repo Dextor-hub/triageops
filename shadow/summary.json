@@ -1,0 +1,8 @@
+{
+  "n": 60,
+  "agreement_rate": 0.8,
+  "human_accuracy": 0.9333,
+  "agent_accuracy": 0.85,
+  "agreement_when_agent_confident": 0.8542,
+  "note": "human routing is simulated (12% misroute rate), see shadow/run_shadow.py"
+}

@@ -1,10 +1,10 @@
 # TriageOps
 
 <!-- BADGES:START -->
-![routing accuracy](https://img.shields.io/badge/routing%20accuracy-85.0%25-yellow)
-![p95 latency](https://img.shields.io/badge/p95%20latency-20%20ms-brightgreen)
+![routing accuracy](https://img.shields.io/badge/routing%20accuracy-83.3%25-yellow)
+![p95 latency](https://img.shields.io/badge/p95%20latency-10%20ms-brightgreen)
 ![cost per 1k tickets](https://img.shields.io/badge/cost%20per%201k%20tickets-Rs%200-blue)
-![escalated to human](https://img.shields.io/badge/escalated%20to%20human-20%25-lightgrey)
+![escalated to human](https://img.shields.io/badge/escalated%20to%20human-22%25-lightgrey)
 <!-- BADGES:END -->
 
 TriageOps reads an incoming IT service desk ticket and decides four things: what kind of problem it is, how urgent it is, which team should own it, and which knowledge-base article probably fixes it. When it is not sure, it says so and hands the ticket to a human instead of guessing.

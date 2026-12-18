@@ -18,37 +18,37 @@
         }
       },
       "priority": {
-        "accuracy": 0.5833,
-        "macro_f1": 0.5958,
+        "accuracy": 0.5667,
+        "macro_f1": 0.5663,
         "per_class_f1": {
           "P1": 0.5,
-          "P2": 0.5,
+          "P2": 0.4651,
           "P3": 0.6333,
-          "P4": 0.75
+          "P4": 0.6667
         }
       },
       "group": {
-        "accuracy": 0.85,
-        "macro_f1": 0.8199,
+        "accuracy": 0.8333,
+        "macro_f1": 0.8053,
         "per_class_f1": {
           "Application Support": 0.7273,
           "End User Computing": 0.8667,
-          "IAM Team": 0.9167,
+          "IAM Team": 0.8696,
           "Messaging Team": 0.8696,
           "Network Ops": 0.9231,
-          "Security Ops": 0.7692,
+          "Security Ops": 0.7143,
           "Service Desk L1": 0.6667
         }
       },
-      "routing_accuracy": 0.85,
-      "escalation_rate": 0.2,
-      "auto_routed": 48,
-      "auto_routed_accuracy": 0.9167,
+      "routing_accuracy": 0.8333,
+      "escalation_rate": 0.2167,
+      "auto_routed": 47,
+      "auto_routed_accuracy": 0.9149,
       "kb_match_rate": 0.8333,
       "latency_ms": {
-        "p50": 16.91,
-        "p95": 20.02,
-        "max": 22.74
+        "p50": 8.98,
+        "p95": 9.56,
+        "max": 12.54
       },
       "cost_rs_per_1k": 0.0,
       "cost_note": "runs locally, no API cost"
@@ -70,10 +70,10 @@
   },
   "headline": {
     "backend": "offline",
-    "routing_accuracy": 0.85,
+    "routing_accuracy": 0.8333,
     "category_accuracy": 0.9167,
-    "escalation_rate": 0.2,
-    "p95_latency_ms": 20.02,
+    "escalation_rate": 0.2167,
+    "p95_latency_ms": 9.56,
     "cost_rs_per_1k": 0.0
   }
 }

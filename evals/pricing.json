@@ -1,0 +1,8 @@
+{
+  "note": "Published list prices, used only to ESTIMATE cost for the Claude path. Check before relying on them.",
+  "checked_on": "2026-12-18",
+  "claude-opus-5-5": {"input_usd_per_mtok": 4.0, "output_usd_per_mtok": 20.0,
+                       "source": "https://platform.claude.com/docs/en/about-claude/pricing"},
+  "usd_to_inr": 96.5,
+  "usd_to_inr_source": "mid-market rate shown on currencyconvert.online/usd/inr (dated 2026-07-26), latest dated figure found"
+}

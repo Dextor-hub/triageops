@@ -1,0 +1,7 @@
+.venv
+.git
+models
+logs
+*.db
+.pytest_cache
+docs

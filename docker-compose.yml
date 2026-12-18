@@ -1,0 +1,22 @@
+services:
+  triageops:
+    build: .
+    ports:
+      - "8050:8050"
+    environment:
+      # leave empty to stay fully offline; set it and TRIAGEOPS_BACKEND=claude to use Claude
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - TRIAGEOPS_BACKEND=${TRIAGEOPS_BACKEND:-offline}
+      - TRIAGEOPS_ESCALATE_BELOW=0.55
+      - TRIAGEOPS_DB_PATH=/app/var/triageops.db
+      - TRIAGEOPS_LOG_PATH=/app/var/triage.jsonl
+    volumes:
+      - triage-data:/app/var
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8050/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  triage-data:

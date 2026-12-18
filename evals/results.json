@@ -1,0 +1,79 @@
+{
+  "golden_set": "data/golden.jsonl",
+  "escalate_below": 0.55,
+  "degraded_model": false,
+  "backends": {
+    "offline": {
+      "n": 60,
+      "category": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.9231,
+        "per_class_f1": {
+          "access": 0.8696,
+          "email": 0.8889,
+          "hardware": 0.9565,
+          "network": 1.0,
+          "security": 0.8235,
+          "software": 1.0
+        }
+      },
+      "priority": {
+        "accuracy": 0.5833,
+        "macro_f1": 0.5958,
+        "per_class_f1": {
+          "P1": 0.5,
+          "P2": 0.5,
+          "P3": 0.6333,
+          "P4": 0.75
+        }
+      },
+      "group": {
+        "accuracy": 0.85,
+        "macro_f1": 0.8199,
+        "per_class_f1": {
+          "Application Support": 0.7273,
+          "End User Computing": 0.8667,
+          "IAM Team": 0.9167,
+          "Messaging Team": 0.8696,
+          "Network Ops": 0.9231,
+          "Security Ops": 0.7692,
+          "Service Desk L1": 0.6667
+        }
+      },
+      "routing_accuracy": 0.85,
+      "escalation_rate": 0.2,
+      "auto_routed": 48,
+      "auto_routed_accuracy": 0.9167,
+      "kb_match_rate": 0.8333,
+      "latency_ms": {
+        "p50": 16.91,
+        "p95": 20.02,
+        "max": 22.74
+      },
+      "cost_rs_per_1k": 0.0,
+      "cost_note": "runs locally, no API cost"
+    },
+    "claude": {
+      "status": "not run",
+      "reason": "ANTHROPIC_API_KEY not set",
+      "cost_estimate": {
+        "label": "ESTIMATE from published list prices, not measured",
+        "model": "claude-opus-5-5",
+        "assumed_input_tokens": 469,
+        "assumed_output_tokens": 150,
+        "usd_per_1k": 4.874,
+        "rs_per_1k": 470.36,
+        "usd_to_inr": 96.5,
+        "prices_checked_on": "2026-12-18"
+      }
+    }
+  },
+  "headline": {
+    "backend": "offline",
+    "routing_accuracy": 0.85,
+    "category_accuracy": 0.9167,
+    "escalation_rate": 0.2,
+    "p95_latency_ms": 20.02,
+    "cost_rs_per_1k": 0.0
+  }
+}

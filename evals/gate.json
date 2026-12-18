@@ -1,0 +1,6 @@
+{
+  "min_routing_accuracy": 0.80,
+  "min_category_accuracy": 0.85,
+  "max_escalation_rate": 0.40,
+  "max_p95_latency_ms": 250
+}

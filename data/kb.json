@@ -1,0 +1,176 @@
+[
+  {
+    "id": "KB-101",
+    "category": "access",
+    "title": "Unlock account or reset AD password",
+    "fix": "Use the self service portal (sspr.company.local) to unlock or reset. If it fails, L1 verifies identity on a call and resets from AD Users and Computers. Sign out of all devices afterwards so old cached passwords stop locking the account."
+  },
+  {
+    "id": "KB-102",
+    "category": "access",
+    "title": "MFA codes not arriving or wrong",
+    "fix": "Check phone time is set to automatic. Re-register the authenticator from the MFA setup page. If the phone number changed, IAM must update it after a manager approval in the access tool."
+  },
+  {
+    "id": "KB-103",
+    "category": "access",
+    "title": "Request access to shared drive, board or folder",
+    "fix": "Raise an access request in the catalog naming the resource. The resource owner approves, then IAM adds the user to the matching AD group. Access shows after the next login."
+  },
+  {
+    "id": "KB-104",
+    "category": "access",
+    "title": "SAP user expired or locked",
+    "fix": "IAM extends validity in SU01 after the manager confirms. User should log off and log back in after 15 minutes."
+  },
+  {
+    "id": "KB-105",
+    "category": "access",
+    "title": "Joiner and leaver account changes",
+    "fix": "HR ticket must exist first. IAM creates or disables the account on the effective date and removes group memberships for leavers."
+  },
+  {
+    "id": "KB-201",
+    "category": "network",
+    "title": "VPN drops or client will not start",
+    "fix": "Update to the latest VPN client, switch to the nearest gateway, and disable power saving on the Wi-Fi adapter. If the client crashes after a Windows update, reinstall it from Software Center."
+  },
+  {
+    "id": "KB-202",
+    "category": "network",
+    "title": "Slow or no Wi-Fi / internet in office",
+    "fix": "Check if others nearby are affected. If a whole floor is down, Network Ops checks the access point and switch uplink. For one user, forget and rejoin the corporate SSID."
+  },
+  {
+    "id": "KB-203",
+    "category": "network",
+    "title": "Internal sites not resolving (DNS)",
+    "fix": "Run ipconfig /flushdns, reconnect VPN, confirm DNS servers are the corporate ones. Escalate to Network Ops if several users see it."
+  },
+  {
+    "id": "KB-204",
+    "category": "network",
+    "title": "Dead LAN port at desk",
+    "fix": "Try another cable and port. Log the desk number so the port can be patched in the comms room."
+  },
+  {
+    "id": "KB-205",
+    "category": "network",
+    "title": "Branch link down",
+    "fix": "Network Ops checks the ISP circuit and fails over to the backup link. Raise a P1/P2 with the carrier if down more than 15 minutes."
+  },
+  {
+    "id": "KB-301",
+    "category": "hardware",
+    "title": "Laptop power, battery or display fault",
+    "fix": "Hard reset (hold power 30 seconds), run the vendor diagnostics, then book a swap with EUC if it fails. Back up data first."
+  },
+  {
+    "id": "KB-302",
+    "category": "hardware",
+    "title": "Printer jam or blank prints",
+    "fix": "Clear the jam using the printer panel guide, check toner levels, and print a test page. Log a vendor call if the fault repeats."
+  },
+  {
+    "id": "KB-303",
+    "category": "hardware",
+    "title": "Docking station and external monitor issues",
+    "fix": "Update dock firmware and display driver, reseat the USB-C cable, and use Win+P to pick Extend."
+  },
+  {
+    "id": "KB-304",
+    "category": "hardware",
+    "title": "Peripheral replacement (keyboard, mouse, headset)",
+    "fix": "Collect a spare from the IT store on the ground floor against the ticket number. Liquid damage needs an EUC inspection."
+  },
+  {
+    "id": "KB-401",
+    "category": "software",
+    "title": "Application crashes or is slow",
+    "fix": "Clear the app cache, repair the install from Software Center, and check for pending updates. Share the error screenshot and time with Application Support."
+  },
+  {
+    "id": "KB-402",
+    "category": "software",
+    "title": "Install software",
+    "fix": "Approved software installs from Software Center without admin rights. Anything not listed needs a catalog request with manager approval."
+  },
+  {
+    "id": "KB-403",
+    "category": "software",
+    "title": "License expired",
+    "fix": "Application Support reassigns a license from the pool. Restart the app and sign in again."
+  },
+  {
+    "id": "KB-404",
+    "category": "software",
+    "title": "Internal portal errors (expense, HR, timesheet)",
+    "fix": "Clear browser cache and retry in a private window. If it still fails, Application Support checks server logs using the time of the error."
+  },
+  {
+    "id": "KB-405",
+    "category": "software",
+    "title": "Windows update stuck",
+    "fix": "Leave it for 30 minutes, then restart. If it loops, EUC runs the update troubleshooter or reimages."
+  },
+  {
+    "id": "KB-501",
+    "category": "email",
+    "title": "Outlook not syncing, password prompts, search broken",
+    "fix": "Restart Outlook, check the connection status, then rebuild the profile. For repeated password prompts clear Windows Credential Manager entries for Office."
+  },
+  {
+    "id": "KB-502",
+    "category": "email",
+    "title": "Mailbox full",
+    "fix": "Archive old mail and empty Deleted Items. Messaging can enable the online archive if the user qualifies."
+  },
+  {
+    "id": "KB-503",
+    "category": "email",
+    "title": "Teams audio, presence or calendar problems",
+    "fix": "Check device settings in Teams, clear the Teams cache folder, and sign out and in. Calendar sync issues need an Exchange check by Messaging."
+  },
+  {
+    "id": "KB-504",
+    "category": "email",
+    "title": "Shared mailbox or distribution list request",
+    "fix": "Raise a catalog request with the owner name. Messaging creates it and grants access within one working day."
+  },
+  {
+    "id": "KB-505",
+    "category": "email",
+    "title": "Emails bouncing (NDR 550)",
+    "fix": "Check the recipient address and whether the domain is blocked. Messaging reviews the message trace."
+  },
+  {
+    "id": "KB-601",
+    "category": "security",
+    "title": "Phishing email received or link clicked",
+    "fix": "Do not reply. Use the Report Phish button. If a link was clicked or details entered, change your password now and Security Ops will isolate the device."
+  },
+  {
+    "id": "KB-602",
+    "category": "security",
+    "title": "Malware alert or strange file changes",
+    "fix": "Disconnect from network immediately and do not shut down. Security Ops will take over the machine remotely."
+  },
+  {
+    "id": "KB-603",
+    "category": "security",
+    "title": "Suspicious login or unexpected OTP",
+    "fix": "Reset password and revoke sessions. Security Ops reviews sign-in logs for the account."
+  },
+  {
+    "id": "KB-604",
+    "category": "security",
+    "title": "Lost or stolen device",
+    "fix": "Report immediately. Security Ops triggers remote wipe and the user files a police report for asset records."
+  },
+  {
+    "id": "KB-605",
+    "category": "security",
+    "title": "Blocked USB or website exception",
+    "fix": "Raise an exception request with business justification. Security Ops approves time-bound access."
+  }
+]
